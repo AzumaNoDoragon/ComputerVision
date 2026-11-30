@@ -5,8 +5,8 @@
 - Gabriel Santos Afini da Silva (RA 2267284)
   
 ## Descrição da abordagem
- 
-Foi utilizada a **abordagem clássica** (extração de características + classificador tradicional), em Python no Google Colab.
+
+Este trabalho avalia como **quatro wavelets** (`haar`, `db4`, `sym4` e `coif1`) se comportam na classificação de texturas ao comparar a entrada em **escala de cinza** com a representação **colorida (espaço de cor Lab)**, utilizando uma **abordagem clássica** (extração de características + Random Forest) em Python no Google Colab.
  
 - **Dataset:** Describable Textures Dataset (DTD). Foram usadas 3 classes (`blotchy`, `cracked` e `studded`, subconjunto aleatório com semente fixa), com 120 imagens cada (360 no total). O dataset do Kaggle traz o DTD duplicado em duas pastas, por conta disso foi lido apenas uma cópia para evitar que a mesma imagem apareça no treino e no teste.
 - **Extração de características:** Transformada Wavelet Discreta 2D (`pywt.wavedec2`), com 4 níveis de decomposição, sobre imagens redimensionadas para 256×256. De cada uma das 13 sub-bandas (aproximação + detalhes horizontal, vertical e diagonal de cada nível) são calculadas 6 estatísticas: média do valor absoluto, desvio padrão, energia, entropia, curtose e assimetria. Resultado: **78 características** por imagem em escala de cinza, ou **234** usando os canais L, a, b (Lab).
