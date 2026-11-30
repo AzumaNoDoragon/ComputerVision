@@ -1,14 +1,9 @@
-○ Descrição da abordagem utilizada (métodos e/ou modelos utilizados) 
-○ Link para o repositório com o código (sem o dataset) e o vídeo de apresentação. 
-○ Link para o dataset utilizado. 
-○ Acurácia(s) obtida(s). 
-○ (Opcional) Instruções de uso. 
-
 # Classificação de Texturas com Transformada Wavelet e Random Forest
  
 ## Equipe
  
 - Gabriel Santos Afini da Silva (RA 2267284)
+  
 ## Descrição da abordagem
  
 Foi utilizada a **abordagem clássica** (extração de características + classificador tradicional), em Python no Google Colab.
@@ -51,4 +46,3 @@ Resultados no conjunto de teste (72 imagens). Precisão, recall e F1-score são 
 1. Abrir `Trabalho_Prático_Processamento_de_Imagens.ipynb` no Google Colab.
 2. Executar todas as células em ordem. O dataset é baixado automaticamente com `kagglehub` (não é necessário fazer upload).
 3. Para testar outras configurações, alterar a seção "Configuração" do notebook: `WAVELET` (`'haar'`, `'db4'`, `'sym4'`, `'coif1'`), `COLORIDO` (`False` = cinza, `True` = Lab), `NIVEIS` e `N_CLASSES` (`None` usa as 47 classes do DTD).
- 
