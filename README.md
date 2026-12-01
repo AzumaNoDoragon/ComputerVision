@@ -20,7 +20,7 @@ Este trabalho avalia como **quatro wavelets** (`haar`, `db4`, `sym4` e `coif1`) 
  
 - **Repositório (código completo, sem o dataset, e vídeo de apresentação):** [Repositório](https://github.com/AzumaNoDoragon/ComputerVision)
 - **Dataset utilizado:** https://www.kaggle.com/datasets/jmexpert/describable-textures-dataset-dtd
-- **Vídeo de apresentação:**
+- **Vídeo de apresentação:** https://drive.google.com/drive/folders/1rF4bxi3GOYTesQ0rnBd0OBiHhRlelMW3?usp=sharing
 
 ## Acurácia obtida
  
